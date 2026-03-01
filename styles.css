@@ -242,7 +242,32 @@ img {
 /* ===== Projects Section ===== */
 .projects {
     padding: 120px 0;
-    background: var(--color-bg-alt);
+    background: #f5f5f5;
+}
+
+.projects .section-title {
+    color: #000;
+}
+
+.projects .section-subtitle {
+    color: #555;
+}
+
+.projects .project-card {
+    background: #fff;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+.projects .project-card:hover {
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+}
+
+.projects .project-content h3 {
+    color: #1a1a1a;
+}
+
+.projects .project-content p {
+    color: #555;
 }
 
 .project-grid {
